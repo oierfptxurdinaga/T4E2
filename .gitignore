@@ -1,0 +1,11 @@
+# Metadatos locales del workspace y los proyectos de Eclipse
+/PROG/workspace/.metadata/
+/PROG/workspace/**/.classpath
+/PROG/workspace/**/.project
+/PROG/workspace/**/.settings/
+
+# Archivos compilados y directorios de salida de Java
+*.class
+/PROG/workspace/**/bin/
+/PROG/workspace/**/build/
+/PROG/workspace/**/target/
