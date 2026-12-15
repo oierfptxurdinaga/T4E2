@@ -1,10 +1,10 @@
-package E2T4;
+package e2T4;
 
-public class main {
+public class Main {
 
 	public static void main(String[] args) {
 		// TODO Auto-generated method stub
-		System.out.println("prueba");
+
 	}
 
 }
