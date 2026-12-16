@@ -85,6 +85,15 @@ public class Plana {
 	}
 	
 	
+	public String csvDatuakPrestatu() {
+	    return csvDatuakPrestatu(",");
+	}
+	
+	public String csvDatuakPrestatu(String sep) {
+		return id +sep+ izena +sep+ prezioa +sep+ data +sep+ kokapena +sep+ gentmax +sep+ gentapuntatuta;
+	}
+	
+	
 	
 }
 

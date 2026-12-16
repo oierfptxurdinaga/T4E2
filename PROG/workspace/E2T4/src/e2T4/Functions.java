@@ -1,5 +1,7 @@
 package e2T4;
 
+import java.nio.file.Files;
+import java.nio.file.Path;
 import java.util.Scanner;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
@@ -145,5 +147,15 @@ public class Functions {
 			System.out.println();
 		}
 	}
+	
+	public static Path getFilePath (String inPath) {
+		Path path = Path.of(inPath);
+		System.out.println("Balaketa tokia: " + path.toAbsolutePath());
+	       if (!Files.exists(path)) {
+	           System.err.println("Ez da existitzen");
+	       }
+	       return path;
+	}
+	
 	
 }
