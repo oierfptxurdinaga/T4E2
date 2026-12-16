@@ -1,0 +1,149 @@
+package e2T4;
+
+import java.util.Scanner;
+import java.util.regex.Matcher;
+import java.util.regex.Pattern;
+
+
+public class Functions {
+
+	public static boolean comprobar(String texto, boolean decimales) {
+		
+		boolean zenbaki = false;
+		
+		if (decimales == true) {
+			if (texto.matches("^[0-9.0-9]+$")) {
+				zenbaki = true;
+			} else {
+				zenbaki = false;
+			}
+				
+		} else {
+			if (texto.matches("^[0-9]+$")) {
+				zenbaki = true;
+			} else {
+				zenbaki = false;
+			}
+		}
+		
+		return zenbaki;
+				
+	}
+	
+	public static int zenbakia(String mezua, int minimoa, int maximoa) {
+		Scanner t = new Scanner(System.in);
+		while (true) {
+			System.out.println(mezua);
+			String entrada = t.nextLine().trim();
+			if (comprobar(entrada, false)) {
+				double zenbakia = Double.parseDouble(entrada);
+				if (zenbakia >= minimoa && zenbakia <= maximoa) {
+					t.close();
+					return Integer.parseInt(entrada);
+				}
+			}
+			System.out.println("Sartu " + minimoa + " eta " + maximoa + " arteko zenbaki bat.");
+		}
+	}
+	
+	
+	public static double prezioa(String mezua) {
+		Scanner t = new Scanner(System.in);
+		while (true) {
+			System.out.println(mezua);
+			String entrada = t.nextLine().trim();
+			if (comprobar(entrada, true)) {
+				double prezioa = Double.parseDouble(entrada.replace(',', '.'));
+				if (prezioa >= 0 && prezioa <= 1000000) {
+					t.close();
+					return prezioa;
+				}
+			}
+			System.out.println("Sartu 0 eta 1000000 arteko prezio bat.");
+		}
+	}
+	
+	public static String testua(String mezua) {
+		Scanner t = new Scanner(System.in);
+		String testua;
+		do {
+			System.out.println(mezua);
+			testua = t.nextLine().trim();
+			if (testua.isEmpty()) {
+				System.out.println("Ezin da hutsik utzi.");
+			}
+		} while (testua.isEmpty());
+		t.close();
+		return testua;
+	}
+	
+	public static void ErakutziLogoa() {
+		String granate = "\u001B[48;2;110;5;35m";
+		String rosa    = "\u001B[38;2;255;182;201m";
+		String crema   = "\u001B[38;2;255;248;231m";
+		String negrita = "\u001B[1m";
+		String reset   = "\u001B[0m";
+
+		String[] logo = {
+		    " _____ _   _ ______ _       ___   _   _ ",
+		    "|  _  | \\ | || ___ \\ |     / _ \\ | \\ | |",
+		    "| | | |  \\| || |_/ / |    / /_\\ \\|  \\| |",
+		    "| | | | . ` ||  __/| |    |  _  || . ` |",
+		    "\\ \\_/ / |\\  || |   | |____| | | || |\\  |",
+		    " \\___/\\_| \\_/\\_|   \\_____/\\_| |_/\\_| \\_/"
+		};
+
+		int ancho = 55;
+
+		System.out.println();
+		System.out.println(granate + rosa + "╭" + "─".repeat(ancho) + "╮" + reset);
+		System.out.println(granate + rosa + "│" + " ".repeat(ancho) + "│" + reset);
+
+		for (String linea : logo) {
+		    int izquierda = (ancho - linea.length()) / 2;
+		    int derecha = ancho - linea.length() - izquierda;
+
+		    System.out.println(
+		        granate + rosa + "│"
+		        + " ".repeat(izquierda)
+		        + crema + negrita + linea
+		        + " ".repeat(derecha)
+		        + rosa + "│" + reset
+		    );
+		}
+
+		System.out.println(granate + rosa + "│" + " ".repeat(ancho) + "│" + reset);
+
+		String lema = "Zure auzoa. Zure jendea. Zure planak.";
+		int margen = (ancho - lema.length()) / 2;
+
+		System.out.println(
+		    granate + rosa + "│"
+		    + " ".repeat(margen)
+		    + crema + lema
+		    + " ".repeat(ancho - margen - lema.length())
+		    + rosa + "│" + reset
+		);
+
+		System.out.println(granate + rosa + "│" + " ".repeat(ancho) + "│" + reset);
+		System.out.println(granate + rosa + "╰" + "─".repeat(ancho) + "╯" + reset);
+		System.out.println();
+
+	}
+	
+	public static int bilatu(int id, int array, int[] Id) {
+		for (int i = 0; i < array; i++) {
+			if (Id[i] == id) {
+				return i;
+			}
+		}
+		return -1;
+	}
+	
+	public static void EzabatuConsola() {
+		for (int i = 0; i < 20; i++) {
+			System.out.println();
+		}
+	}
+	
+}

@@ -21,6 +21,68 @@ public class Plana {
 		this.gentmax = gentmax;
 		this.gentapuntatuta = gentapuntatuta;
 	}
+
+	public Integer getId() {
+		return id;
+	}
+
+	public void setId(Integer id) {
+		this.id = id;
+	}
+
+	public String getIzena() {
+		return izena;
+	}
+
+	public void setIzena(String izena) {
+		this.izena = izena;
+	}
+
+	public Double getPrezioa() {
+		return prezioa;
+	}
+
+	public void setPrezioa(Double prezioa) {
+		this.prezioa = prezioa;
+	}
+
+	public String getData() {
+		return data;
+	}
+
+	public void setData(String data) {
+		this.data = data;
+	}
+
+	public String getKokapena() {
+		return kokapena;
+	}
+
+	public void setKokapena(String kokapena) {
+		this.kokapena = kokapena;
+	}
+
+	public Integer getGentmax() {
+		return gentmax;
+	}
+
+	public void setGentmax(Integer gentmax) {
+		this.gentmax = gentmax;
+	}
+
+	public Integer getGentapuntatuta() {
+		return gentapuntatuta;
+	}
+
+	public void setGentapuntatuta(Integer gentapuntatuta) {
+		this.gentapuntatuta = gentapuntatuta;
+	}
+
+	@Override
+	public String toString() {
+		return "Plana [id=" + id + ", izena=" + izena + ", prezioa=" + prezioa + ", data=" + data + ", kokapena="
+				+ kokapena + ", gentmax=" + gentmax + ", gentapuntatuta=" + gentapuntatuta + "]";
+	}
 	
 	
 	
