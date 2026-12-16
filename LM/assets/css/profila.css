@@ -1,0 +1,18 @@
+.perfil {
+    display: block;
+}
+
+.datos-perfil {
+    border: 1px solid #680924;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+.perfil h1 {
+    color: #680924;
+}
+
+.perfil p {
+    font-size: 16px;
+    line-height: 1.5;
+}

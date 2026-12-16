@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="eu">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Onplan</title>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&amp;display=swap">
+        <link rel="icon" type="image/png" href="assets/favicon.png">
+        <link rel="stylesheet" href="assets/css/main.css">
+        <link rel="stylesheet" href="assets/css/arakatu.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"> 
+    </head>
+    <body>
+        <header class="header">
+            <div class="logo-header">
+                <a href="index.html"><img src="assets/img/logoak/Logo-crema.png" alt="Onplanen logotipoa" height="100"></a>
+            </div>
+            <div class="menu-header">
+                <nav aria-label="Nabigazio nagusia"><ul class="opciones-header">
+                <li><a class="texto-blanco" href="index.html">Hasiera</a></li>
+                <li><a class="texto-blanco" href="Arakatu.html">Arakatu</a></li>
+                <li><a class="texto-blanco" href="Nire-agenda.html">Nire agenda</a></li>
+                <li><a class="texto-blanco" href="Profila.html">Profila</a></li>
+                <li><a class="texto-blanco" href="Babesleak.html">Babesleak</a></li>
+                <li><a class="texto-blanco" href="Kontaktuak.html">Kontaktuak</a></li>
+            </ul></nav>
+            </div>
+            <div class="boton-header">
+                <a class="boton1" href="Berria.html"> <i class="fa-solid fa-plus" aria-hidden="true"></i> Plan bat argitaratu</a>
+            </div>
+        </header>
+
+        <main class="contenedor-arakatu">
+            
+            <div class="cabecera-arakatu">
+                <span class="subtitulo-arakatu">AUZOKO AGENDA</span>
+                <h1 class="titulo-arakatu">Planak arakatu</h1>
+                <p class="desc-arakatu">Iragazi, ezagutu eta aurkitu zure tokia.</p>
+            </div>
+
+            
+           <div class="caja-filtros">
+                    <div class="fila-elem">
+                        <div class="grupo-filtro">
+                            <label for="data">Data</label>
+                        <input type="date" id="data" name="data" required>
+                        </div>
+                        <div class="grupo-filtro">
+                            <label for="kategoria-iragazkia">Kategoria</label>
+                            <select id="kategoria-iragazkia" name="kategoria-iragazkia">
+                                <option>Guztiak</option>
+                                <option>Tailerrak</option>
+                                <option>Kirolak</option>
+                                <option>Kultura</option>
+                                <option>Komunitatea</option>
+                            </select>
+                        </div>
+                        <div class="grupo-filtro">
+                            <label for="prezio-iragazkia">Prezioa</label>
+                            <select id="prezio-iragazkia" name="prezio-iragazkia">
+                                <option>Guztiak</option>
+                                <option>Doan</option>
+                                <option>Ordainpekoa</option>
+                            </select>
+                        </div>
+                
+                        <div class="grupo-filtro">
+                            <label for="eremu-iragazkia">Eremua</label>
+                            <select id="eremu-iragazkia" name="eremu-iragazkia">
+                                <option>Guztiak</option>
+                                <option>Otxarkoaga</option>
+                                <option>Txurdinaga</option>
+                            </select>
+                        </div>
+                    </div>
+            </div>
+
+           
+            <p class="contador-planes">8 plan aurkitu dira</p>
+
+            
+            <div class="contenedor-tarjetas">
+                <a class="a" href="planak/Argazkilaritza.html">
+                    <div class="tarjeta">
+                        <img class="tarjeta-imagen" src="assets/img/ekitaldiak/argazkilaritza.jpg" alt="Argazkilaritza tailerra">
+                        <div class="cont-card">
+                            <span class="etiqueta">Tailerrak</span>
+                            <h2 class="tarjeta-titulo">Argazkilaritza tailerra</h2>
+                            <p class="tarjeta-info">15 urr. · Otxarkoaga · Doan · 14 leku libre</p>
+                        </div>
+                    </div>
+                </a>
+
+                <a class="a" href="planak/Kirolak.html">
+                    <div class="tarjeta">
+                        <img class="tarjeta-imagen" src="assets/img/ekitaldiak/saskibaloia.jpg" alt="Saskibaloi-txapelketa">
+                        <div class="cont-card">
+                            <span class="etiqueta">Kirolak</span>
+                            <h2 class="tarjeta-titulo">Saskibaloi-txapelketa</h2>
+                            <p class="tarjeta-info">17 urr. · Txurdinaga · Doan · 20 leku libre</p>
+                        </div>
+                    </div>
+                </a>
+
+                <a class="a" href="planak/Liburu-truke.html">
+                    <div class="tarjeta">
+                        <img class="tarjeta-imagen" src="assets/img/ekitaldiak/liburuak.jpg" alt="Liburu-trukea">
+                        <div class="cont-card">
+                            <span class="etiqueta">Kultura</span>
+                            <h2 class="tarjeta-titulo">Liburu-trukea</h2>
+                            <p class="tarjeta-info">18 urr. · Otxarkoaga · 2 € · 12 leku libre</p>
+                        </div>
+                    </div>
+                </a>
+
+                <a class="a" href="planak/Komunitatea.html">
+                    <div class="tarjeta">
+                            <img class="tarjeta-imagen" src="assets/img/ekitaldiak/boluntariotza.jpg" alt="Boluntarioaren eguna">
+                        <div class="cont-card">
+                            <span class="etiqueta">Komunitatea</span>
+                            <h2 class="tarjeta-titulo">Boluntarioaren eguna</h2>
+                            <p class="tarjeta-info">21 urr. · Txurdinaga · Doan · 18 leku libre</p>
+                        </div>
+                    </div>
+                </a>
+                <a class="a" href="planak/Sukaldaritza.html">
+                    <div class="tarjeta">
+                        <img class="tarjeta-imagen" src="assets/img/ekitaldiak/sukaldaritza.jpg" alt="Sukaldaritza tailerra">
+                        <div class="cont-card">
+                            <span class="etiqueta">Tailerrak</span>
+                            <h2 class="tarjeta-titulo">Sukaldaritza tailerra</h2>
+                            <p class="tarjeta-info">24 urr. · Otxarkoaga · 5 € · 16 leku libre</p>
+                        </div>
+                    </div>
+                </a>
+                <a class="a" href="planak/Mendi-ibilaldia.html">
+                    <div class="tarjeta">
+                        <img class="tarjeta-imagen" src="assets/img/ekitaldiak/mendi-ibilaldia.jpg" alt="Mendi-ibilaldia">
+                        <div class="cont-card">
+                            <span class="etiqueta">Kirolak</span>
+                            <h2 class="tarjeta-titulo">Mendi-ibilaldia</h2>
+                            <p class="tarjeta-info">25 urr. · Txurdinaga · Doan · 25 leku libre</p>
+                        </div>
+                    </div>
+                </a>
+                <a class="a" href="planak/Musika.html">
+                    <div class="tarjeta">
+                        <img class="tarjeta-imagen" src="assets/img/ekitaldiak/musika.jpg" alt="Auzoko kontzertua">
+                        <div class="cont-card">
+                            <span class="etiqueta">Kultura</span>
+                            <h2 class="tarjeta-titulo">Auzoko kontzertua</h2>
+                            <p class="tarjeta-info">30 urr. · Otxarkoaga · 3 € · 40 leku libre</p>
+                        </div>
+                    </div>
+                </a>
+                <a class="a" href="planak/Yoga.html">
+                    <div class="tarjeta">
+                        <img class="tarjeta-imagen" src="assets/img/ekitaldiak/yoga.jpg" alt="Yoga parkean">
+                        <div class="cont-card">
+                            <span class="etiqueta">Kirolak</span>
+                            <h2 class="tarjeta-titulo">Yoga parkean</h2>
+                            <p class="tarjeta-info">31 urr. · Txurdinaga · Doan · 15 leku libre</p>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </main>
+
+        <footer>
+            <div class="pie">
+                <a href="index.html"><img src="assets/img/logoak/Logo-crema.png" alt="Onplanen logotipoa" height="100"></a>
+                <div>
+                    <p class="titulito-footer">Orriak</p>
+                    <ul class="opciones-footer">
+                        <li><a class="texto-blanco" href="index.html">Hasiera</a></li>
+                        <li><a class="texto-blanco" href="Arakatu.html">Arakatu</a></li>
+                        <li><a class="texto-blanco" href="Nire-agenda.html">Nire agenda</a></li>
+                        <li><a class="texto-blanco" href="Profila.html">Profila</a></li>
+                        <li><a class="texto-blanco" href="Berria.html">Plan bat argitaratu</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <p class="titulito-footer">Lege-informazioa</p>
+                    <ul class="opciones-footer">
+                        <li><a class="texto-blanco" href="index.html#cookieak">Cookie-politika</a></li>
+                        <li><a class="texto-blanco" href="index.html#lege-oharra">Lege-oharra</a></li>
+                        <li><a class="texto-blanco" href="index.html#pribatutasuna">Pribatutasun-politika</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright-footer">
+                <p>© 2026 Onplan. Eskubide guztiak erreserbatuta.</p>
+            </div>
+        </footer>
+    </body>
+</html>

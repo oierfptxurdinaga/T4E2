@@ -1,0 +1,16 @@
+.fila-elem {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 16px;
+}
+
+.caja-filtros {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 25px;
+    border: 1px solid #e2d9d0;
+    border-radius: 16px;
+    background-color: #ffffff;
+    margin-bottom: 24px;
+}

@@ -1,0 +1,53 @@
+.berria {
+    display: block;
+}
+
+.berria h1 {
+    color: #680924;
+    margin-top: 25px;
+}
+
+.caja-berria {
+    max-width: 650px;
+    background-color: white;
+    border: 1px solid #e2d9d0;
+    border-radius: 10px;
+    padding: 25px;
+    margin-top: 25px;
+}
+
+.caja-berria h2 {
+    margin-top: 0;
+    margin-bottom: 25px;
+    font-size: 22px;
+}
+
+.caja-berria label {
+    display: block;
+    margin-top: 20px;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.caja-berria input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px;
+    border: 1px solid #bfa4a6;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.laguntza {
+    margin-top: 8px;
+    color: #4a4a4a;
+    font-size: 14px;
+}
+
+.berria-botoiak {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 30px;
+}
