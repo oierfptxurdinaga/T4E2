@@ -33,7 +33,7 @@ public class Maina {
 			
 			switch (aukera1) {
 			case 1:
-				
+				Artxiboak.irakurri(Artxiboak.planak.toString());
 				break;
 			case 2:
 				
