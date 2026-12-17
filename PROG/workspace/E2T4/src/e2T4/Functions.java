@@ -34,13 +34,15 @@ public class Functions {
 	
 	public static int zenbakia(String mezua, int minimoa, int maximoa) {
 		Scanner t = new Scanner(System.in);
+	
 		while (true) {
 			System.out.println(mezua);
 			String entrada = t.nextLine().trim();
+	
 			if (comprobar(entrada, false)) {
 				double zenbakia = Double.parseDouble(entrada);
 				if (zenbakia >= minimoa && zenbakia <= maximoa) {
-					t.close();
+					//t.close();
 					return Integer.parseInt(entrada);
 				}
 			}
