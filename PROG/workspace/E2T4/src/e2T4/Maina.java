@@ -3,10 +3,6 @@ package e2T4;
 import java.util.ArrayList;
 import java.util.Scanner;
 
-import Erronka.apuntatu;
-import Erronka.besteak;
-import Erronka.kudeatu;
-
 public class Maina {
 
 	public static void main(String[] args) {
@@ -33,7 +29,7 @@ public class Maina {
 			System.out.println("1. Kudeatu plana");
 			System.out.println("2. Planera apuntatu");
 			System.out.println("3. Irten");
-			aukera1 = besteak.zenbakia("Aukeratu:", 1, 3);
+			aukera1 = Functions.zenbakia("Aukeratu:", 1, 3);
 			
 			switch (aukera1) {
 			case 1:
