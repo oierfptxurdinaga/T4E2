@@ -9,8 +9,8 @@ public class Maina {
 		// TODO Auto-generated method stub
 
 		Scanner t = new Scanner(System.in);
-		int aukera1 = 0;
-		Artxiboak.log("Programa hasi da");
+		int aukera1;
+		
 		Plana plan1 = new Plana(1, "Argazkilaritza tailerra", 3.0, "2026-10-15", "Otxarkoaga", 20, 6);
 		Plana plan2 = new Plana(2, "Saskibaloi-txapelketa", 6.0, "2026-10-17", "Txurdinaga", 30, 10);
 		Plana plan3 = new Plana(3, "Liburu-trukea", 2.0, "2026-10-18", "Otxarkoaga", 20, 8);
@@ -21,8 +21,7 @@ public class Maina {
 		planak.add(plan2);
 		planak.add(plan3);
 		planak.add(plan4);
-		Artxiboak.log("Datuak kargatu dira");
-
+		
 		do {
 			Functions.EzabatuConsola();
 			Functions.ErakutziLogoa();
@@ -31,20 +30,21 @@ public class Maina {
 			System.out.println("2. Planera apuntatu");
 			System.out.println("3. Irten");
 			aukera1 = Functions.zenbakia("Aukeratu:", 1, 3);
-			System.out.println(aukera1);
 			
 			switch (aukera1) {
-				case 1:
-					Artxiboak.log("Lehenengo aukeran sartu da");
-					System.out.println("pasa por aqui");
-					break;
-				case 2:
-					System.out.println("Sakatu Enter menu nagusira itzultzeko.");
-					break;
-			}
+			case 1:
+				
+				break;
+			case 2:
+				
+				System.out.println("Sakatu Enter menu nagusira itzultzeko.");
+				t.nextLine();
+				break;
+		}
 			
-		} while (true);
+		} while (aukera1 != 3);
 		
+		t.close();
 	}
 
 }

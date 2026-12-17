@@ -1,0 +1,1 @@
+id,izena,prezioa,data,kokapena,gentmax,gentapuntatuta
