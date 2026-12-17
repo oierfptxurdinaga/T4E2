@@ -9,6 +9,13 @@ import java.util.regex.Pattern;
 
 public class Functions {
 
+	private static Scanner t = new Scanner(System.in);
+
+	public static String lerroa(String mezua) {
+		System.out.println(mezua);
+		return t.nextLine();
+	}
+
 	public static boolean comprobar(String texto, boolean decimales) {
 		
 		boolean zenbaki = false;
@@ -33,16 +40,15 @@ public class Functions {
 	}
 	
 	public static int zenbakia(String mezua, int minimoa, int maximoa) {
-		Scanner t = new Scanner(System.in);
+
 	
 		while (true) {
-			System.out.println(mezua);
-			String entrada = t.nextLine().trim();
+			String entrada = lerroa(mezua).trim();
 	
 			if (comprobar(entrada, false)) {
 				double zenbakia = Double.parseDouble(entrada);
 				if (zenbakia >= minimoa && zenbakia <= maximoa) {
-					//t.close();
+
 					return Integer.parseInt(entrada);
 				}
 			}
@@ -52,14 +58,13 @@ public class Functions {
 	
 	
 	public static double prezioa(String mezua) {
-		Scanner t = new Scanner(System.in);
+
 		while (true) {
-			System.out.println(mezua);
-			String entrada = t.nextLine().trim();
+			String entrada = lerroa(mezua).trim();
 			if (comprobar(entrada, true)) {
 				double prezioa = Double.parseDouble(entrada.replace(',', '.'));
 				if (prezioa >= 0 && prezioa <= 1000000) {
-					t.close();
+
 					return prezioa;
 				}
 			}
@@ -68,20 +73,19 @@ public class Functions {
 	}
 	
 	public static String testua(String mezua) {
-		Scanner t = new Scanner(System.in);
+
 		String testua;
 		do {
-			System.out.println(mezua);
-			testua = t.nextLine().trim();
+			testua = lerroa(mezua).trim();
 			if (testua.isEmpty()) {
 				System.out.println("Ezin da hutsik utzi.");
 			}
 		} while (testua.isEmpty());
-		t.close();
+
 		return testua;
 	}
 	
-	public static void ErakutziLogoa() {
+	public static void ErakutziLogoa(String izena) {
 		String granate = "\u001B[48;2;110;5;35m";
 		String rosa    = "\u001B[38;2;255;182;201m";
 		String crema   = "\u001B[38;2;255;248;231m";
@@ -97,7 +101,7 @@ public class Functions {
 		    " \\___/\\_| \\_/\\_|   \\_____/\\_| |_/\\_| \\_/"
 		};
 
-		int ancho = 55;
+		int ancho = Math.max(55, izena.length() + 10);
 
 		System.out.println();
 		System.out.println(granate + rosa + "╭" + "─".repeat(ancho) + "╮" + reset);
@@ -116,6 +120,18 @@ public class Functions {
 		    );
 		}
 
+		System.out.println(granate + rosa + "│" + " ".repeat(ancho) + "│" + reset);
+
+				String agurra = "Kaixo, " + izena + "!";
+		int ezkerra = (ancho - agurra.length()) / 2;
+		int eskuina = ancho - agurra.length() - ezkerra;
+		System.out.println(
+		    granate + rosa + "│"
+		    + " ".repeat(ezkerra)
+		    + crema + negrita + agurra
+		    + " ".repeat(eskuina)
+		    + rosa + "│" + reset
+		);
 		System.out.println(granate + rosa + "│" + " ".repeat(ancho) + "│" + reset);
 
 		String lema = "Zure auzoa. Zure jendea. Zure planak.";
@@ -161,3 +177,5 @@ public class Functions {
 	
 	
 }
+
+
