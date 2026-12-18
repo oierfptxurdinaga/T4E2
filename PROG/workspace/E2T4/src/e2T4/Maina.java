@@ -35,22 +35,23 @@ public class Maina {
 			
 			switch (aukera1) {
 			case 1:
-				for (Plana p : planak) {
-			        System.out.println(p);
-			    }
-			    System.out.println("Sakatu Enter menu nagusira itzultzeko.");
-			    t.nextLine();
 				if (!erabiltzailea[2].equals("ADMIN")) {
 					System.out.println("Ez duzu planak kudeatzeko baimenik.");
+					Functions.lerroa("Sakatu Enter menu nagusira itzultzeko.");
 					break;
 				}
-				Artxiboak.irakurri(Artxiboak.planak.toString());
-				break;
-			case 2:
-				
+				for (Plana p : planak) {
+					System.out.println(p);
+				}
 				Functions.lerroa("Sakatu Enter menu nagusira itzultzeko.");
 				break;
-		}
+			case 2:
+				for (Plana p : planak) {
+					System.out.println(p);
+				}
+				Functions.lerroa("Sakatu Enter menu nagusira itzultzeko.");
+				break;
+			}
 			
 		} while (aukera1 != 3);
 		
