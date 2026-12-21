@@ -62,6 +62,16 @@ public class Artxiboak {
 	    }
 	    return planak;
 	}
+		public static String[] irakurriOrdena(String ruta) {
+			Path path = Path.of(ruta);
+			try {
+			List<String> lines = Files.readAllLines(path);
+	        return lines.get(0).split(",");
+	    } catch (IOException e) {
+	        e.printStackTrace();
+	    }
+    return new String[0];
+	}
 	public static String[] erabiltzaileaBilatu(String izena, String pasahitza) {
 		Path bidea = Path.of("Datuak/erabiltzaileak.csv");
 		try {
