@@ -38,7 +38,10 @@ public class Maina {
 					Functions.lerroa("Sakatu Enter menu nagusira itzultzeko.");
 					break;
 				}
-				Artxiboak.irakurriOrdena("Datuak/orden.txt");
+				for (String s : ordena) {
+					System.out.print(s + " ");
+				}
+				System.out.println(" ");
 				for (Plana p : planak) {
 					System.out.println(p);
 				}
