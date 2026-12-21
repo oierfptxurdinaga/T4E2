@@ -28,21 +28,18 @@ public class Maina {
 		do {
 			Functions.EzabatuConsola();
 			Functions.ErakutziLogoa(erabiltzailea[1]);
-			System.out.println("-- Menua --");
-			if (erabiltzailea[2].equals("ADMIN")) {
-				System.out.println("1. Plana kudeatu");
-				System.out.println("2. Planera apuntatu");
-				System.out.println("3. Irten");
-				aukera1 = Functions.zenbakia("Aukeratu:", 1, 3);
-			} else {
-				System.out.println("1. Planera apuntatu");
-				System.out.println("2. Irten");
-				aukera1 = Functions.zenbakia("Aukeratu:", 1, 2);
-				// Erabiltzailearen aukerak switch-eko 2 eta 3 kasuetara egokitu.
-				aukera1 = aukera1 + 1;
-			}
 			
-			switch (aukera1) {
+			if (erabiltzailea[2].equals("ADMIN")) {
+                aukera1 = Functions.menuaErakutsi(new String[] { "Irten", "Plana kudeatu", "Planera apuntatu"});
+            } else {
+                aukera1 = Functions.menuaErakutsi(new String[] { "Irten", "Planera apuntatu" });
+                // Menu honetako 1 aukera switch-eko 2 kasua da.
+                if (aukera1 == 1) {
+                    aukera1 = 2;
+                }
+            }
+
+            switch (aukera1) {
 			case 1:
 				if (!erabiltzailea[2].equals("ADMIN")) {
 					System.out.println("Ez duzu planak kudeatzeko baimenik.");
@@ -56,11 +53,13 @@ public class Maina {
 				break;
 		}
 			
-		} while (aukera1 != 3);
+		} while (aukera1 != 0);
 		
 		
 	}
 
 }
+
+
 
 
