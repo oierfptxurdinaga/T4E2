@@ -16,7 +16,51 @@ public class Functions {
 		return t.nextLine();
 	}
 
-	public static boolean comprobar(String texto, boolean decimales) {
+	    // Testua eta ertzak ONPLANen koloreekin erakutsi.
+    public static void txartela(String[] lerroak) {
+        String atzealdea = "\u001B[48;2;110;5;35m";
+        String arrosa = "\u001B[38;2;255;182;201m";
+        String krema = "\u001B[38;2;255;248;231m";
+        String amaiera = "\u001B[0m";
+        int zabalera = 55;
+        for (String lerroa : lerroak) {
+            zabalera = Math.max(zabalera, lerroa.length() + 6);
+        }
+        System.out.println(atzealdea + arrosa + "╭" + "─".repeat(zabalera) + "╮" + amaiera);
+        for (String lerroa : lerroak) {
+            System.out.println(atzealdea + arrosa + "│" + krema + "   " + lerroa
+                    + " ".repeat(zabalera - lerroa.length() - 3) + arrosa + "│" + amaiera);
+        }
+        System.out.println(atzealdea + arrosa + "╰" + "─".repeat(zabalera) + "╯" + amaiera);
+    }
+
+    // Aukerak 0tik zenbakitu, erakutsi eta hautatutako zenbakia itzuli.
+    public static int menuaErakutsi(String[] aukerak) {
+        if (aukerak == null || aukerak.length == 0) {
+            throw new IllegalArgumentException("Menuak gutxienez aukera bat behar du.");
+        }
+        String[] lerroak = new String[aukerak.length + 4];
+        lerroak[0] = "";
+        lerroak[1] = "AUKERATU AUKERA BAT";
+        lerroak[2] = "";
+        for (int i = 0; i < aukerak.length; i++) {
+            lerroak[i + 3] = i + ". " + aukerak[i];
+        }
+        lerroak[lerroak.length - 1] = "";
+        txartela(lerroak);
+        return zenbakia("   Zure aukera >", 0, aukerak.length - 1);
+    }
+    public static String eremua(String izenburua) {
+        String arrosa = "\u001B[38;2;255;182;201m";
+        String amaiera = "\u001B[0m";
+        System.out.println(arrosa + "   ┌─ " + izenburua + " " + "─".repeat(30) + amaiera);
+        System.out.print(arrosa + "   │  > " + amaiera);
+        String balioa = t.nextLine();
+        System.out.println(arrosa + "   └" + "─".repeat(45) + amaiera);
+        System.out.println();
+        return balioa;
+    }
+public static boolean comprobar(String texto, boolean decimales) {
 		
 		boolean zenbaki = false;
 		
@@ -177,5 +221,7 @@ public class Functions {
 	
 	
 }
+
+
 
 
