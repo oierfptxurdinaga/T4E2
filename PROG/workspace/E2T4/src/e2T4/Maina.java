@@ -11,10 +11,13 @@ public class Maina {
 		int aukera;
 		String[] erabiltzailea = null;
 		
-		aukera = Functions.menuaErakutsi(new String[] { "Erregistratu", "Log in"}, "Aukeratu, erabiltzaile berria erregistratuko duzu edo Log in egingo duzu");
+		aukera = Functions.menuaErakutsi(new String[] { "Irten", "Erregistratu", "Log in"}, "Aukeratu, erabiltzaile berria erregistratuko duzu edo Log in egingo duzu");
 		
 		switch(aukera) {
 		case 0:
+			System.out.println("Navarrete la chupa");
+			return;
+		case 1:
 			Login.erregistratu();
 			
 			erabiltzailea = Login.saioaHasi();
@@ -22,7 +25,7 @@ public class Maina {
 				return;
 			}
 			break;
-		case 1:
+		case 2:
 			erabiltzailea = Login.saioaHasi();
 			if (erabiltzailea == null) {
 				return;
@@ -84,6 +87,6 @@ public class Maina {
 
 }
 
-
+ 
 
 
