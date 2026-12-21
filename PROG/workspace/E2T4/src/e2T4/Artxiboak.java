@@ -5,6 +5,7 @@ import java.io.FileWriter;
 import java.io.IOException;
 import java.nio.file.Files;
 import java.nio.file.Path;
+import java.util.ArrayList;
 import java.util.List;
 
 public class Artxiboak {
@@ -34,6 +35,32 @@ public class Artxiboak {
 		} catch (IOException e) {
 			System.err.println("Errorea irakurtzean: " + e.getMessage());
 		}
+	
+	}
+	public static ArrayList<Plana> kargatuPlanak(String ruta) {
+	    ArrayList<Plana> planak = new ArrayList<Plana>();
+	    Path path = Path.of(ruta);
+	    try {
+	        List<String> lines = Files.readAllLines(path);
+	        for (int i = 0; i < lines.size(); i++) {
+	            String line = lines.get(i);
+	            String[] zatiak = line.split(",");
+
+	            int id = Integer.parseInt(zatiak[0]);
+	            String izena = zatiak[1];
+	            double prezioa = Double.parseDouble(zatiak[2]);
+	            String data = zatiak[3];
+	            String lekua = zatiak[4];
+	            int edukiera = Integer.parseInt(zatiak[5]);
+	            int min = Integer.parseInt(zatiak[6]);
+
+	            Plana p = new Plana(id, izena, prezioa, data, lekua, edukiera, min);
+	            planak.add(p);
+	        }
+	    } catch (IOException e) {
+	        System.err.println("Errorea irakurtzean: " + e.getMessage());
+	    }
+	    return planak;
 	}
 	public static String[] erabiltzaileaBilatu(String izena, String pasahitza) {
 		Path bidea = Path.of("Datuak/erabiltzaileak.csv");
