@@ -27,21 +27,27 @@ public class Functions {
             zabalera = Math.max(zabalera, lerroa.length() + 6);
         }
         System.out.println(atzealdea + arrosa + "╭" + "─".repeat(zabalera) + "╮" + amaiera);
-        for (String lerroa : lerroak) {
-            System.out.println(atzealdea + arrosa + "│" + krema + "   " + lerroa
+        for (int i = 0; i < lerroak.length; i++) {
+            String lerroa = lerroak[i];
+            String lodia = "";
+            if (i == 1) {
+                lodia = "\u001B[1m";
+            }
+            System.out.println(atzealdea + arrosa + "│" + krema + "   "
+                    + lodia + lerroa + "\u001B[22m"
                     + " ".repeat(zabalera - lerroa.length() - 3) + arrosa + "│" + amaiera);
         }
         System.out.println(atzealdea + arrosa + "╰" + "─".repeat(zabalera) + "╯" + amaiera);
     }
 
     // Aukerak 0tik zenbakitu, erakutsi eta hautatutako zenbakia itzuli.
-    public static int menuaErakutsi(String[] aukerak) {
+    public static int menuaErakutsi(String[] aukerak, String titulua) {
         if (aukerak == null || aukerak.length == 0) {
             throw new IllegalArgumentException("Menuak gutxienez aukera bat behar du.");
         }
         String[] lerroak = new String[aukerak.length + 4];
         lerroak[0] = "";
-        lerroak[1] = "AUKERATU AUKERA BAT";
+        lerroak[1] = titulua;
         lerroak[2] = "";
         for (int i = 0; i < aukerak.length; i++) {
             lerroak[i + 3] = i + ". " + aukerak[i];
@@ -221,6 +227,7 @@ public static boolean comprobar(String texto, boolean decimales) {
 	
 	
 }
+
 
 
 
