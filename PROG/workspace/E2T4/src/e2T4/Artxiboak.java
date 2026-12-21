@@ -65,19 +65,22 @@ public class Artxiboak {
 	public static String[] erabiltzaileaBilatu(String izena, String pasahitza) {
 		Path bidea = Path.of("Datuak/erabiltzaileak.csv");
 		try {
-			List<String> lerroak = Files.readAllLines(bidea);
-			for (int i = 1; i < lerroak.size(); i++) {
-				String[] datuak = lerroak.get(i).split(",");
-				if (datuak.length == 4) {
-					if (datuak[1].equals(izena) && datuak[2].equals(pasahitza)) {
-						if (datuak[3].equals("ADMIN") || datuak[3].equals("ERABILTZAILE")) {
-							return new String[] {datuak[0], datuak[1], datuak[3]};
-						}
-					}
-				}
-			}
+		    List<String> lerroak = Files.readAllLines(
+		        Path.of("Datuak/erabiltzaileak.csv")
+		    );
+
+		    for (int i = 1; i < lerroak.size(); i++) {
+		        String[] datuak = lerroak.get(i).split(",");
+
+		        if (datuak.length == 4
+		                && datuak[1].equals(izena)
+		                && datuak[2].equals(pasahitza)
+		                && (datuak[3].equals("ADMIN") || datuak[3].equals("ERABILTZAILE"))) {
+		            return new String[] {datuak[0], datuak[1], datuak[3]};
+		        }
+		    }
 		} catch (IOException e) {
-			error("Errorea irakurtzean: " + e.getMessage());
+		    error("Errorea irakurtzean: " + e.getMessage());
 		}
 		return null;
 	}

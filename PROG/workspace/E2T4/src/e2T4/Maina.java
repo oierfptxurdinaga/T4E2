@@ -19,11 +19,11 @@ public class Maina {
 		do {
 			Functions.EzabatuConsola();
 			Functions.ErakutziLogoa(erabiltzailea[1]);
-			
+			 
 			if (erabiltzailea[2].equals("ADMIN")) {
-                aukera1 = Functions.menuaErakutsi(new String[] { "Irten", "Plana kudeatu", "Planera apuntatu"});
+                aukera1 = Functions.menuaErakutsi(new String[] { "Irten", "Plana kudeatu", "Planera apuntatu"}, "Navarrete la chupa en modo administrador");
             } else {
-                aukera1 = Functions.menuaErakutsi(new String[] { "Irten", "Planera apuntatu" });
+                aukera1 = Functions.menuaErakutsi(new String[] { "Irten", "Planera apuntatu"}, "Navarrete la chupa en modo normal");
                 // Menu honetako 1 aukera switch-eko 2 kasua da.
                 if (aukera1 == 1) {
                     aukera1 = 2;
