@@ -7,13 +7,33 @@ public class Maina {
 
 	public static void main(String[] args) {
 		// TODO Auto-generated method stub
-
-		Login.erregistratu();
 		
-		String[] erabiltzailea = Login.saioaHasi();
-		if (erabiltzailea == null) {
-			return;
+		int aukera;
+		String[] erabiltzailea = null;
+		
+		aukera = Functions.menuaErakutsi(new String[] { "Erregistratu", "Log in"}, "Aukeratu, erabiltzaile berria erregistratuko duzu edo Log in egingo duzu");
+		
+		switch(aukera) {
+		case 0:
+			Login.erregistratu();
+			
+			erabiltzailea = Login.saioaHasi();
+			if (erabiltzailea == null) {
+				return;
+			}
+			break;
+		case 1:
+			erabiltzailea = Login.saioaHasi();
+			if (erabiltzailea == null) {
+				return;
+			}
+			break;
 		}
+		
+//		String[] erabiltzailea = Login.saioaHasi();
+//		if (erabiltzailea == null) {
+//			return;
+//		}
 		int aukera1;
 		
 		ArrayList<Plana> planak = Artxiboak.kargatuPlanak("Datuak/planak.csv");
