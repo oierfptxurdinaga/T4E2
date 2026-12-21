@@ -1,4 +1,6 @@
 id,erabiltzailea,pasahitza,rola
 1,admin,Admin123!,ADMIN
 2,usuario,Usuario123!,ERABILTZAILE
-
+3,usuario1,Usuario321!,ERABILTZAILE
+4,Aritz,Aritz1,ERABILTZAILE
+5,Unai,Unai1,ERABILTZAILE

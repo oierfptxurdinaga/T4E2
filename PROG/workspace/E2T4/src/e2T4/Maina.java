@@ -8,6 +8,8 @@ public class Maina {
 	public static void main(String[] args) {
 		// TODO Auto-generated method stub
 
+		Login.erregistratu();
+		
 		String[] erabiltzailea = Login.saioaHasi();
 		if (erabiltzailea == null) {
 			return;
