@@ -15,6 +15,7 @@ public class Maina {
 		int aukera1;
 		
 		ArrayList<Plana> planak = Artxiboak.kargatuPlanak("Datuak/planak.csv");
+		String[] ordena = Artxiboak.irakurriOrdena("Datuak/orden.txt");
 		
 		do {
 			Functions.EzabatuConsola();
@@ -37,6 +38,7 @@ public class Maina {
 					Functions.lerroa("Sakatu Enter menu nagusira itzultzeko.");
 					break;
 				}
+				Artxiboak.irakurriOrdena("Datuak/orden.txt");
 				for (Plana p : planak) {
 					System.out.println(p);
 				}
