@@ -95,6 +95,10 @@ main > .boton2 {
     color: white;
 }
 
+.texto-blanco a{
+    text-decoration: none;
+}
+
 footer {
     background-color: #680924;
     color: #fff;
